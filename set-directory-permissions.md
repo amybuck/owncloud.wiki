@@ -1,0 +1,1 @@
+After completing the installation, you must immediately set the directory permissions in your ownCloud installation as strictly as possible for stronger security. After you do so, you ownCloud server will be ready to use.
