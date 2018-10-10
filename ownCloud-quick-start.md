@@ -133,3 +133,7 @@ service apache2 reload
 ```
 
 ## Run the Installation Wizard
+After restarting Apache, you must complete the installation by running either the Graphical Installation Wizard or the command line with the `occ` command. To enable this, temporarily change the ownership on your ownCloud directories to your HTTP user.
+```
+chown -R www-data:www-data /var/www/owncloud/
+```
