@@ -11,3 +11,5 @@ This quick start explains how to install an ownCloud server and connect to the s
 * [Manage trusted domains](https://github.com/amybuck/owncloud/wiki/manage-trusted-domains)
 
 ### System administration
+
+* [Add user account](https://github.com/amybuck/owncloud/wiki/add-user-account)
