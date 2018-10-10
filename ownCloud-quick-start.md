@@ -58,7 +58,8 @@ subscription-manager repos --enable rhel-server-rhscl-7-eus-rpms
 sudo yum install httpd mariadb-server php72 php72-php \
   php72-php-gd php72-php-mbstring php72-php-mysqlnd
 ```
-You are now done getting your system ready for the ownCloud server. Continue with the next steps to install the software.
+Continue with the next steps to install the ownCloud server software.
+
 **1**. Download the tar bin from [ownCloud Download Page](https://owncloud.org/install).
 **2**. Download the corresponding checksum file.
 **3**. Verify the MD5 or SHA256 sum.
