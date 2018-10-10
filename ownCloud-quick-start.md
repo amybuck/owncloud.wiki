@@ -16,7 +16,7 @@ sudo apt-get install -y apache2 mariadb-server libapache2-mod-php7.2 \
     php7.2-mysql php7.2-pgsql php-smbclient php-ssh2 \
     php7.2-sqlite3 php7.2-xml php7.2-zip
 ```
-**2**. Use the following script to install the smbclient.
+**2**. Use the following script to install `smbclient`.
 ```
 #!/usr/bin/expect
 spawn wget -O /tmp/go-pear.phar http://pear.php.net/go-pear.phar
