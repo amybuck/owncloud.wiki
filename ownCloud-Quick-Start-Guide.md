@@ -2,4 +2,4 @@ This quick start explains how to install an ownCloud server and connect to the s
 
 See the following links to install your ownCloud Server:
 
-* [Install required packages](https://github.com/amybuck/owncloud/wiki/Installation)
+* [Install required packages](https://github.com/amybuck/owncloud/wiki/Install-required-packages)
