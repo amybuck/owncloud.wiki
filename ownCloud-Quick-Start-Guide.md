@@ -14,3 +14,4 @@ This quick start explains how to install an ownCloud server and connect to the s
 
 * [Add user account](https://github.com/amybuck/owncloud/wiki/add-user-account)
 * [Connect using a mobile device](https://github.com/amybuck/owncloud/wiki/connect-mobile-device)
+* [Connect using a desktop client](https://github.com/amybuck/owncloud/wiki/connect-desktop-client)
