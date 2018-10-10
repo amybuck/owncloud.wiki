@@ -12,7 +12,7 @@ This quick start explains how to install an ownCloud server and connect to the s
 Installing ownCloud on Linux from our Open Build Service packages is the preferred method (see [Linux Package Manager Installation](https://doc.owncloud.org/server/latest/admin_manual/installation/linux_installation.html)). These are maintained by ownCloud engineers, and you can use your package manager to keep your ownCloud server up-to-date.
 
 ## Install the required packages
-On a machine running a clean Ubuntu 16.04 LTS server, install the required and recommended modules for a typical ownCloud installation.
+**Step 1**. On a machine running a clean Ubuntu 16.04 LTS server, install the required and recommended modules for a typical ownCloud installation.
 ```
 # If the add-apt-repository command is not available install software-properties-common
 sudo add-apt-repository ppa:ondrej/php
