@@ -1,6 +1,6 @@
 This quick start explains how to install an ownCloud server and connect to the server as a client. The information included assumes you are using Red Hat Enterprise Linux 6 and 7, with a MySQL database attached to the server network.
 
-Links to install ownCloud Server:
+## Links
 
 * [Install required packages](https://github.com/amybuck/owncloud/wiki/Install-required-packages)
 
