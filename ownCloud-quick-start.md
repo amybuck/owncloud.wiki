@@ -112,4 +112,24 @@ a2enmod dir
 a2enmod mime
 ```
 
-blah
+**5**. Disable any server-configured authentication for ownCloud, as it uses Basic authentication internally for DAV services.
+```
+Satisfy Any
+```
+
+**6**. When using SSL, take special note of the `ServerName`. You should specify one in the server configuration as well as in the `CommonName` field of the certificate.
+
+**7**. Restart Apache.
+```
+service apache2 restart
+```
+
+## Enable SSL
+Open a terminal and run these commands to enable the `ssl` module and default site.
+```
+a2enmod ssl
+a2ensite default-ssl
+service apache2 reload
+```
+
+## Run the Installation Wizard
