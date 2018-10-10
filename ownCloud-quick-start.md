@@ -53,7 +53,9 @@ sudo yum install httpd mariadb-server php72 php72-php \
 ## Install ownCloud Server
 
 **1**. Download the tar bin from [ownCloud Download Page](https://owncloud.org/install).
+
 **2**. Download the corresponding checksum file.
+
 **3**. Verify the MD5 or SHA256 sum.
 ```
 md5sum -c owncloud-x.y.z.tar.bz2.md5 < owncloud-x.y.z.tar.bz2
