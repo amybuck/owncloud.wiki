@@ -8,6 +8,6 @@ This quick start explains how to install an ownCloud server and connect to the s
 ### Configuration
 
 * [Set directory permission](https://github.com/amybuck/owncloud/wiki/set-directory-permissions)
-* [Manage trusted domains)(https://github.com/amybuck/owncloud/wiki/manage-trusted-domains)
+* [Manage trusted domains](https://github.com/amybuck/owncloud/wiki/manage-trusted-domains)
 
 ### System administration
