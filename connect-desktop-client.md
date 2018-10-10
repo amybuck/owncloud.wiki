@@ -4,4 +4,4 @@ This brief information explains how to connect to a desktop client for Windows.
 
 **2**. Follow the installation wizard.
 
-**3**. Go to (insert server address here) to access the ownCloud server.
+**3**. Go to 192.168.1.50:8080 to access the ownCloud server.
