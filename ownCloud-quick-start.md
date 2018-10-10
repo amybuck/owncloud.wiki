@@ -76,5 +76,40 @@ tar -xjf owncloud-x.y.z.tar.bz2
 unzip owncloud-x.y.z.zip
 ```
 ## Configure Apache Web Server
+**1**. Create a `/etc/apache2/sites-available/owncloud.conf` file with the following lines, replacing the directory and other file paths with your own.
+```
+Alias /owncloud "/var/www/owncloud/"
 
+<Directory /var/www/owncloud/>
+  Options +FollowSymlinks
+  AllowOverride All
 
+ <IfModule mod_dav.c>
+  Dav off
+ </IfModule>
+
+ SetEnv HOME /var/www/owncloud
+ SetEnv HTTP_HOME /var/www/owncloud
+
+</Directory>
+```
+
+**2**. Create a symlink to `/etc/apache2/sites-enabled`.
+```
+ln -s /etc/apache2/sites-available/owncloud.conf /etc/apache2/sites-enabled/owncloud.conf
+```
+
+**3**. Enable `mod_rewrite`.
+```
+a2enmod rewrite
+```
+
+**4**. Enable additional recommended modules.
+```
+a2enmod headers
+a2enmod env
+a2enmod dir
+a2enmod mime
+```
+
+blah
